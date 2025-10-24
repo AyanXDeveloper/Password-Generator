@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Generate Password</h1>
+
+    <label for="text">Letters to Include in the text:</label>
+    <input maxlength="5" id="text" type="text" name="text" id="text">
+
+    <div class="lenght">
+        <label class="passlen" for="passLenght">Password Lenght</label>
+        <div>
+            <input type="range" name="passLenght" id="passLenght" min="3" max="15" value="8">
+            <output for="passLenght" id="rangeValue">8</output>
+        </div>
+    </div>
+
+    <button onclick="passwordGenerator()">
+        Password Generator
+    </button>
+
+    <div>
+        <p>You Password is: <span id="pass"></span></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
